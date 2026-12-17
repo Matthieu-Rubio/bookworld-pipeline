@@ -24,13 +24,18 @@ Il crée ou remplace la base `bookworld_final.db`, qui contient 5 tables :
 
 ## 3. Configurer le token
 
-L'API est protégée par un token. Créer un fichier `.env` à la racine du projet :
+L'accès aux données de l'API est protégé par un token : une clé secrète que le client doit fournir
+à chaque requête. Pour des raisons de sécurité, ce token n'est pas inclus dans le dépôt
+(le fichier `.env` est exclu par le `.gitignore`).
+
+Chaque utilisateur définit donc son propre token dans un fichier `.env`, placé à la racine du projet :
 
 ```text
 API_TOKEN=votre_token_secret
 ```
 
-Le fichier `.env` est exclu du dépôt par le `.gitignore` : le token n'est jamais publié.
+Au démarrage, l'API lit cette valeur. Toute requête vers `/sales-by-country` doit ensuite présenter
+le même token dans l'en-tête `X-API-Token` (voir section 4).
 
 ## 4. Lancer l'API
 
