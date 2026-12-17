@@ -3,7 +3,9 @@
 
 ## 1. Installation
 
-Prérequis : Python 3.12 ou plus récent.
+Prérequis : Python 3.12 ou plus récent, et le fichier des ventes `sales_raw.csv` à placer
+à la racine du projet. Ce fichier contient des données personnelles (nom et prénom des clients) :
+il n'est pas publié dans ce dépôt.
 
 ```bash
 python -m venv .venv
@@ -11,6 +13,7 @@ python -m venv .venv
 source .venv/bin/activate       # macOS / Linux
 pip install -r requirements.txt
 ```
+
 
 ## 2. Exécuter le pipeline
 
@@ -73,7 +76,7 @@ Codes de réponse :
 | `schema_final.sql` | Structure de la base finale (tables et clés) |
 | `capture_schema.png` | Schéma relationnel de la base finale |
 | `schema_relation.drawio` | Fichier source du schéma |
-| `sales_raw.csv` | Source : ventes brutes |
+| `sales_raw.csv` | Source : ventes brutes (non publiée, contient des données personnelles) |
 | `bookworld_reference.db` | Source : référentiel pays et canaux |
 | `bookworld_final.db` | Base finale produite par le pipeline |
 | `requirements.txt` | Dépendances Python |
